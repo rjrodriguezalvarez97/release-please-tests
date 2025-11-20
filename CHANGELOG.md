@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/rjrodriguezalvarez97/release-please-tests/compare/v1.5.0...v1.5.1) (2025-11-20)
+
+
+### Bug Fixes
+
+* fix in example ([#14](https://github.com/rjrodriguezalvarez97/release-please-tests/issues/14)) ([0c34e3f](https://github.com/rjrodriguezalvarez97/release-please-tests/commit/0c34e3fb268e60e8335eaa4750e577085351eb14))
+
 ## [1.5.0](https://github.com/rjrodriguezalvarez97/release-please-tests/compare/v1.4.0...v1.5.0) (2025-11-20)
 
 
