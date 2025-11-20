@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.2.0](https://github.com/rjrodriguezalvarez97/release-please-tests/compare/v1.1.0...v1.2.0) (2025-11-20)
+
+
+### Features
+
+* feat 5 ([fe666ba](https://github.com/rjrodriguezalvarez97/release-please-tests/commit/fe666bac458e53cc078378f87a5f0c6b233bfefc))
+* feat 6 ([362dc8a](https://github.com/rjrodriguezalvarez97/release-please-tests/commit/362dc8a3caebef51ae4d937c40c7a79a0b94840b))
+
+
+### Bug Fixes
+
+* release-please ([ae2e0a6](https://github.com/rjrodriguezalvarez97/release-please-tests/commit/ae2e0a6e9618f0a51b59f77d6d6f085407e49c3c))
+
 ## [1.1.0](https://github.com/rjrodriguezalvarez97/release-please-tests/compare/v1.0.0...v1.1.0) (2025-11-20)
 
 
