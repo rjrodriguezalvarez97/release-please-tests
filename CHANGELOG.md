@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/rjrodriguezalvarez97/release-please-tests/compare/v1.3.0...v1.3.1) (2025-11-20)
+
+
+### Bug Fixes
+
+* changes needed ([#9](https://github.com/rjrodriguezalvarez97/release-please-tests/issues/9)) ([810c67b](https://github.com/rjrodriguezalvarez97/release-please-tests/commit/810c67b6d7de06e3b01fb2c184926b7cbf768f74))
+
 ## [1.3.0](https://github.com/rjrodriguezalvarez97/release-please-tests/compare/v1.2.0...v1.3.0) (2025-11-20)
 
 
