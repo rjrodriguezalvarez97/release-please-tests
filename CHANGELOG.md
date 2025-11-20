@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/rjrodriguezalvarez97/release-please-tests/compare/v1.2.0...v1.2.1) (2025-11-20)
+
+
+### Bug Fixes
+
+* fixing the whole app ([#6](https://github.com/rjrodriguezalvarez97/release-please-tests/issues/6)) ([638833e](https://github.com/rjrodriguezalvarez97/release-please-tests/commit/638833ec3db54fe02d6b015d2a8c5e6d99a1af2a))
+
 ## [1.2.0](https://github.com/rjrodriguezalvarez97/release-please-tests/compare/v1.1.0...v1.2.0) (2025-11-20)
 
 
