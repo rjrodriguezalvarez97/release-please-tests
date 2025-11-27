@@ -17,7 +17,7 @@ jobs:
         with:
           script: |
               try {
-                await github.rest.actions.createOrUpdateRepoVariable({
+                await github.rest.actions.createRepoVariable({
                   owner: context.repo.owner,
                   repo: context.repo.repo,
                   name: 'STAGING_LOCKED',
@@ -26,6 +26,7 @@ jobs:
                 console.log('Set STAGING_LOCKED=true');
               } catch (error) {
                 console.error('Failed to set variable:', error.message);
+                throw error
               }
             
       
