@@ -1,0 +1,26 @@
+name: Add Label to PR
+
+on:
+  repository_dispatch:
+    types: [add-pr-label]
+
+permissions:
+  pull-requests: write
+
+jobs:
+  add-label:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Add label to PR
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const prNumber = ${{ github.event.client_payload.pr_number }};
+            const labelName = '${{ github.event.client_payload.label }}' || 'needs-review';
+            
+            github.rest.issues.addLabels({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: prNumber,
+              labels: [labelName]
+            })
