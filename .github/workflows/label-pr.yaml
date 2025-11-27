@@ -40,7 +40,7 @@ jobs:
           github-token: ${{ secrets.MY_RELEASE_PLEASE_TOKEN }}
           script: |
             const username = '${{ github.event.client_payload.username }}' || 'rjrodriguezalvarez97';
-            const labelName = '${{ github.event.client_payload.label }}' || 'needs-review';
+            const labelName = '${{ github.event.client_payload.label }}' || 'blocked';
             
             // Get all open PRs
             const { data: pullRequests } = await github.rest.pulls.list({
