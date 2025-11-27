@@ -61,4 +61,4 @@ jobs:
               } catch (error) {
                 console.error(`Failed to add label to PR #${pr.number}:`, error.message);
               }
-            }name: Add Label to User PRs
+            }
