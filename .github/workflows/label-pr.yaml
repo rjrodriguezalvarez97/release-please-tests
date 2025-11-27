@@ -1,4 +1,4 @@
-name: Add Label to User PRs
+name: Add Label to User PRs and Lock Staging
 
 on:
   repository_dispatch:
@@ -6,11 +6,29 @@ on:
 
 permissions:
   pull-requests: write
+  actions: write
 
 jobs:
   add-label:
     runs-on: ubuntu-latest
     steps:
+      - name: Set staging locked variable
+        uses: actions/github-script@v7
+        with:
+          script: |
+              try {
+                await github.rest.actions.createOrUpdateRepoVariable({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  name: 'STAGING_LOCKED',
+                  value: 'true'
+                });
+                console.log('Set STAGING_LOCKED=true');
+              } catch (error) {
+                console.error('Failed to set variable:', error.message);
+              }
+            
+      
       - name: Add label to all PRs by user
         uses: actions/github-script@v7
         with:
@@ -43,4 +61,4 @@ jobs:
               } catch (error) {
                 console.error(`Failed to add label to PR #${pr.number}:`, error.message);
               }
-            }
+            }name: Add Label to User PRs
