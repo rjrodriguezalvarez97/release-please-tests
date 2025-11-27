@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.6.0](https://github.com/rjrodriguezalvarez97/release-please-tests/compare/v1.5.0...v1.6.0) (2025-11-27)
+
+
+### Features
+
+* 10 ([227ad1e](https://github.com/rjrodriguezalvarez97/release-please-tests/commit/227ad1ed01982dd9c7ac7f8d76e259d0f866c00c))
+
+
+### Bug Fixes
+
+* mark all open pr by user as blocked ([9af1c76](https://github.com/rjrodriguezalvarez97/release-please-tests/commit/9af1c767e67f4e98575034aa70f240a624d2b33d))
+
 ## [1.5.0](https://github.com/rjrodriguezalvarez97/release-please-tests/compare/v1.4.0...v1.5.0) (2025-11-20)
 
 
